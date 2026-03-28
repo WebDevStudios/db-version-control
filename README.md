@@ -3,6 +3,7 @@
 **Sync WordPress to version-controlled JSON files for easy Git workflows.**
 
 [![WordPress](https://img.shields.io/badge/WordPress-5.0%2B-blue.svg)](https://wordpress.org/) [![PHP](https://img.shields.io/badge/PHP-7.4%2B-purple.svg)](https://php.net/) [![License](https://img.shields.io/badge/License-GPL%20v2%2B-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![gitcgr](https://gitcgr.com/badge/WebDevStudios/db-version-control.svg)](https://gitcgr.com/WebDevStudios/db-version-control)
 
 ## Overview
 
